@@ -1,6 +1,6 @@
 <p align="center">
   <img src="./.github/workflows/Gemini_Generated_Image_767da190230e5a48.png"
-       width="100%"
+       width="60%"
        alt="Govind Maskare" />
 </p>
 
