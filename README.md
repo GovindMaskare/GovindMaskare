@@ -1,27 +1,50 @@
-<h1 align="center">Hi 👋, I'm Govind Maskare</h1>
-<h3 align="center">💻 Aspiring Software Developer | MERN Stack Developer | C++ & DSA Enthusiast</h3>
-<p align="center">I'm a passionate Computer Science student from India who enjoys building real-world applications, solving coding challenges, and continuously learning new technologies.</p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Govind%20Maskare&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=MERN%20Stack%20Developer%20%7C%20C%2B%2B%20%26%20DSA&descAlignY=60" width="100%" alt="Govind Maskare" /></p>
 
-<p align="left"><img src="https://komarev.com/ghpvc/?username=govindmaskare&label=Profile%20views&color=0e75b6&style=flat" alt="govindmaskare" /></p>
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Aspiring+Software+Developer;Building+real-world+applications;Solving+DSA+challenges+in+C%2B%2B;Always+learning+new+tech" alt="Typing intro" /></p>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<!-- YOUR-LINKEDIN-ID ko apni asli LinkedIn ID se badlo -->
-<a href="https://linkedin.com/in/YOUR-LINKEDIN-ID" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" /></a>
-<a href="https://www.codechef.com/users/govindm12" target="_blank"><img align="center" src="https://cdn.simpleicons.org/codechef/A0724F" alt="CodeChef" height="30" width="40" /></a>
-<a href="https://leetcode.com/u/govindm12/" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="LeetCode" height="30" width="40" /></a>
-<a href="https://www.hackerearth.com/@govindmaskare20" target="_blank"><img align="center" src="https://cdn.simpleicons.org/hackerearth/7B7FE0" alt="HackerEarth" height="30" width="40" /></a>
-</p>
+<p align="center"><img src="https://komarev.com/ghpvc/?username=govindmaskare&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="Profile views" /></p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left">
-<img src="https://skillicons.dev/icons?i=c,cpp,html,css,js,ts,react,redux,nodejs,express,mongodb,mysql,python" alt="Languages and tools" />
-<img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge" alt="SQL Server" height="48" />
-</p>
+## 🚀 About Me
+
+```js
+const govind = {
+  education: "B.Tech CSE (AI & ML), GHRCE Nagpur",
+  experience: "Intern @ PMRG Solution, Pune (2026)",
+  stack: ["MongoDB", "Express", "React", "Node.js"],
+  focus: ["DSA with C++", "Real-world projects"],
+};
+```
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+| Area | Tools |
+|:---:|:---:|
+| **Languages** | <img src="https://skillicons.dev/icons?i=c,cpp,js,ts,python" alt="Languages" /> |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=html,css,react,redux" alt="Frontend" /> |
+| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express" alt="Backend" /> |
+| **Database** | <img src="https://skillicons.dev/icons?i=mongodb,mysql" alt="Databases" /> <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge" alt="SQL Server" /> |
+
+</div>
+
+## 📊 GitHub Analytics
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs?username=govindmaskare&locale=en&layout=compact&theme=tokyonight" alt="Top languages" />
-<img src="https://github-readme-stats.vercel.app/api?username=govindmaskare&show_icons=true&locale=en&theme=tokyonight" alt="GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api?username=govindmaskare&show_icons=true&theme=tokyonight&hide_border=true" height="170" alt="GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs?username=govindmaskare&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="Top languages" />
+</p>
+<p align="center"><img src="https://streak-stats.demolab.com/?user=govindmaskare&theme=tokyonight&hide_border=true" alt="GitHub streak" /></p>
+<p align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=govindmaskare&theme=tokyo-night&hide_border=true" width="100%" alt="Activity graph" /></p>
+
+## 🤝 Connect with Me
+
+<p align="center">
+<a href="https://linkedin.com/in/YOUR-LINKEDIN-ID"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+<a href="mailto:YOUR-EMAIL"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://leetcode.com/u/govindm12/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+<a href="https://www.codechef.com/users/govindm12"><img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef" /></a>
+<a href="https://www.hackerearth.com/@govindmaskare20"><img src="https://img.shields.io/badge/HackerEarth-2C3454?style=for-the-badge&logo=hackerearth&logoColor=white" alt="HackerEarth" /></a>
 </p>
 
-<p align="center"><img src="https://streak-stats.demolab.com/?user=govindmaskare&theme=tokyonight" alt="GitHub streak" /></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=120&section=footer" width="100%" alt="" /></p>
