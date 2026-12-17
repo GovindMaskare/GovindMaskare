@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./Gemini_Generated_Image_767da190230e5a48.png"
+  <img src="./.github/workflows/Gemini_Generated_Image_767da190230e5a48.png"
        width="100%"
        alt="Govind Maskare" />
 </p>
