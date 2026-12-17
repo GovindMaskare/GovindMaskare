@@ -1,5 +1,7 @@
 <h1 align="center">
-  <span style="color:#2563EB;">Govind Maskare</span>
+  <a href="#" style="color: #2563EB; text-decoration: none;">
+    Govind Maskare
+  </a>
 </h1>
 
 <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Aspiring+Software+Developer;Building+real-world+applications;Solving+DSA+challenges+in+C%2B%2B;Always+learning+new+tech" alt="Typing intro" /></p>
