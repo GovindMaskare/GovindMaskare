@@ -12,7 +12,7 @@
 <a href="https://leetcode.com/u/govindm12/"><img src="https://img.shields.io/badge/LeetCode-B7791F?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
 <a href="https://www.codechef.com/users/govindm12"><img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef" /></a>
 <a href="https://www.hackerrank.com/profile/govindmaskare20"><img src="https://img.shields.io/badge/HackerRank-00875A?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank" /></a>
-<a href="https://www.hackerearth.com/@govindmaskare20"><img src="https://img.shields.io/badge/HackerEarth-2C3454?style=for-the-badge&logo=hackerearth&logoColor=white" alt="HackerEarth" /></a>
+
 </p>
 
 ## 🚀 About Me
